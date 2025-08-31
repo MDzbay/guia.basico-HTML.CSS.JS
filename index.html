@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Guia de Consulta HTML + CSS + JS</title>
+  <!-- Link externo para o CSS: define cores, fontes, layouts e efeitos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================================
+       Seção 1: Estrutura básica do HTML
+       - Mostra um título e um parágrafo simples
+       - <div> é um contêiner genérico para agrupar elementos
+  ================================ -->
+  <div class="secao secao1">
+    <h1>Seção 1: Estrutura Básica</h1>
+    <!-- <p> representa parágrafos de texto -->
+    <p>Exemplo de parágrafo simples, mostrando a estrutura básica do HTML.</p>
+    <hr> <!-- Linha horizontal para separar visualmente conteúdos -->
+  </div>
+
+  <!-- ================================
+       Seção 2: Títulos e Textos
+       - H1 a H6 representam títulos de diferentes níveis
+       - <b>, <i>, <u>, <mark>, <small>, <del> demonstram formatação de texto
+       - <blockquote> para citações em bloco
+       - <pre> mantém espaços e quebras de linha
+  ================================ -->
+  <div class="secao secao2">
+    <h1>Seção 2: Títulos e Textos</h1>
+    <h2>Título H2</h2>
+    <h3>Título H3</h3>
+    <h4>Título H4</h4>
+    <h5>Título H5</h5>
+    <h6>Título H6</h6>
+
+    <p>
+      Texto em <b>negrito</b>, <i>itálico</i>, <u>sublinhado</u>, 
+      <mark>marcado</mark>, <small>pequeno</small>, <del>riscado</del>.
+    </p>
+
+    <blockquote>Citação em bloco.</blockquote>
+
+    <pre>Texto pré-formatado
+com quebras de linha e espaços.</pre>
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 3: Listas
+       - <ul> lista não ordenada
+       - <ol> lista ordenada
+       - <dl>, <dt>, <dd> lista de definição
+  ================================ -->
+  <div class="secao secao3">
+    <h1>Seção 3: Listas</h1>
+
+    <h3>Lista não ordenada:</h3>
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
+
+    <h3>Lista ordenada:</h3>
+    <ol>
+      <li>Primeiro</li>
+      <li>Segundo</li>
+      <li>Terceiro</li>
+    </ol>
+
+    <h3>Lista de definição:</h3>
+    <dl>
+      <dt>HTML</dt> <!-- Termo da definição -->
+      <dd>Linguagem de marcação de páginas web</dd> <!-- Definição do termo -->
+      <dt>CSS</dt>
+      <dd>Linguagem de estilo para páginas web</dd>
+    </dl>
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 4: Links e Imagens
+       - <a href="URL"> cria links clicáveis
+       - target="_blank" abre o link em nova aba
+       - <img src="caminho" alt="texto"> insere imagens
+  ================================ -->
+  <div class="secao secao4">
+    <h1>Seção 4: Links e Imagens</h1>
+    <a href="https://developer.mozilla.org/pt-BR/" target="_blank">Ir para MDN</a>
+    <br><br>
+    <img src="Imagens/cubo.png" title="cubo" alt="cubo" width="25%" height="15%">
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 5: Tabelas
+       - <table> cria uma tabela
+       - <thead> define cabeçalho
+       - <tbody> define corpo da tabela
+       - <tr> define linhas, <th> cabeçalho de coluna, <td> dados da célula
+  ================================ -->
+  <div class="secao secao5">
+    <h1>Seção 5: Tabelas</h1>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Idade</th>
+          <th>Cidade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ana</td>
+          <td>20</td>
+          <td>São Paulo</td>
+        </tr>
+        <tr>
+          <td>João</td>
+          <td>25</td>
+          <td>Rio de Janeiro</td>
+        </tr>
+        <tr>
+          <td>Maria</td>
+          <td>30</td>
+          <td>Belo Horizonte</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 6: Formulários
+       - <form> agrupa campos de entrada
+       - <label for="id"> associa texto ao input
+       - <input> campo de dados
+       - <textarea> campo de texto longo
+       - <button type="submit/reset/button"> diferentes tipos de botão
+  ================================ -->
+<div class="secao secao6">
+    <h1>Seção 6: Formulários</h1>
+    <form id="meuFormulario">
+      <!-- Campos de entrada diversos -->
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" placeholder="Digite seu nome"><br><br>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" placeholder="Digite seu e-mail"><br><br>
+
+      <label for="senha">Senha:</label>
+      <input type="password" id="senha" placeholder="Digite sua senha"><br><br>
+
+      <label for="numero">Número:</label>
+      <input type="number" id="numero" min="0" max="100"><br><br>
+
+      <label for="data">Data:</label>
+      <input type="date" id="data"><br><br>
+
+      <label for="hora">Hora:</label>
+      <input type="time" id="hora"><br><br>
+
+      <label for="cor">Cor favorita:</label>
+      <input type="color" id="cor"><br><br>
+
+      <label for="range">Nível (0 a 10):</label>
+      <input type="range" id="range" min="0" max="10"><br><br>
+
+      <label for="url">Website:</label>
+      <input type="url" id="url" placeholder="https://"><br><br>
+
+      <label for="tel">Telefone:</label>
+      <input type="tel" id="tel" placeholder="(xx) xxxxx-xxxx"><br><br>
+
+      <label for="busca">Busca:</label>
+      <input type="search" id="busca" placeholder="Pesquisar..."><br><br>
+
+      <label for="arquivo">Enviar arquivo:</label>
+      <input type="file" id="arquivo"><br><br>
+
+      <label for="mensagem">Mensagem:</label><br>
+      <textarea id="mensagem" rows="4" cols="30" placeholder="Digite sua mensagem"></textarea><br><br>
+
+      <label for="opcao">Escolha uma opção:</label>
+      <select id="opcao">
+        <option value="a">Opção A</option>
+        <option value="b">Opção B</option>
+        <option value="c">Opção C</option>
+      </select><br><br>
+
+      <p>Gênero:</p>
+      <input type="radio" id="masculino" name="genero" value="masculino">
+      <label for="masculino">Masculino</label>
+      <input type="radio" id="feminino" name="genero" value="feminino">
+      <label for="feminino">Feminino</label><br><br>
+
+      <p>Interesses:</p>
+      <input type="checkbox" id="html" value="html">
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" value="css">
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" value="js">
+      <label for="js">JavaScript</label><br><br>
+
+      <!-- Botões de envio, reset e botão simples -->
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpar</button>
+      <button type="button">Botão Simples</button>
+    </form>
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 7: Multimídia
+       - <video> e <audio> reproduzem mídia
+       - controls adiciona barra de controles
+  ================================ -->
+  <div class="secao secao7">
+    <h1>Seção 7: Multimídia</h1>
+    <video width="300" controls>
+      <source src="Imagens/mov_bbb.mp4" type="video/mp4">
+      Seu navegador não suporta vídeos.
+    </video><br><br>
+
+    <audio controls>
+      <source src="Imagens/horse.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio.
+    </audio>
+    <hr>
+  </div>
+
+  <!-- ================================
+       Seção 8: Div, Span e Tags Semânticas
+       - <div> bloco genérico
+       - <span> texto inline
+       - <header>, <nav>, <main>, <footer> tags semânticas
+  ================================ -->
+  <div class="secao secao8">
+    <h1>Seção 8: Div, Span e Tags Semânticas</h1>
+    <div class="caixa">Eu sou uma div (bloco).</div>
+    <p>Eu sou um texto com um <span class="destaque">span</span> em destaque.</p>
+
+    <header>Header (cabeçalho)</header>
+    <nav>Nav (menu)</nav>
+    <main>Main (conteúdo principal)</main>
+    <footer>Footer (rodapé)</footer>
+  </div>
+
+  <!-- ================================
+       Seção 9: JavaScript
+       - <button> aciona funções JS
+       - <p> usado para exibir mensagens dinamicamente
+  ================================ -->
+  <div class="secao secao9">
+    <h1>Seção 9: JavaScript</h1>
+    <p>Exemplo simples de interação com JavaScript.</p>
+    <button id="btnClique">Clique em mim!</button>
+    <p id="msgJS"></p>
+  </div>
+
+  <!-- Link para o arquivo JS externo -->
+  <script src="script.js"></script>
+</body>
+</html>
